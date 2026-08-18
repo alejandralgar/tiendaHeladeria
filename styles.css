@@ -1,0 +1,102 @@
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f8ff; /* azul muy claro */
+  color: #333;
+}
+
+/* Menú */
+header {
+  background: #4a90e2; /* azul vibrante */
+  padding: 10px 0;
+}
+
+#menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+#menu ul li {
+  margin: 0 15px;
+}
+
+#menu ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+#menu ul li a:hover {
+  color: #ffe082; /* amarillo pastel */
+}
+
+/* Secciones */
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+section h2 {
+  color: #4a90e2;
+  margin-bottom: 20px;
+}
+
+/* Lista de sabores */
+#sabores ul {
+  list-style: none;
+  padding: 0;
+}
+
+#sabores ul li {
+  background: #e1f5fe;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 8px;
+  width: 50%;
+}
+
+/* Formulario Inscripciones */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+form label {
+  margin-top: 10px;
+}
+
+form input {
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 250px;
+}
+
+form button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #357abd;
+}
+
+/* Footer */
+footer {
+  background: #4a90e2;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
